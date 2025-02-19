@@ -30,9 +30,11 @@
 **Struktuur:**
 
 Tabel traffic_lights (Liiklusfoorid)
+
 ![image](https://github.com/user-attachments/assets/31e1db8b-4e16-44c8-8cfd-7ba53341eb2e)
 
 Tabel logs (Sündmuste logi)
+
 ![image](https://github.com/user-attachments/assets/3f2daacd-3e92-463f-befd-79e3b6677958)
 
 
